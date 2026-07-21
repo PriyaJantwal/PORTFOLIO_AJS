@@ -1,0 +1,71 @@
+<section class="contact" id="contact">
+
+    <h1>Get In Touch</h1>
+
+    <p class="subtitle">
+        Have a project in mind? Let's connect!
+    </p>
+
+    <div class="contact-container">
+
+        <div class="info">
+
+            <div class="box">
+                <h3>Email</h3>
+                <p>{{ portfolio.email }}</p>
+            </div>
+
+            <div class="box">
+                <h3>Phone</h3>
+                <p>{{ portfolio.phone }}</p>
+            </div>
+
+            <div class="box">
+                <h3>Location</h3>
+                <p>{{ portfolio.location }}</p>
+            </div>
+
+        </div>
+
+        <form>
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                [(ngModel)]="name"
+                name="name">
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                [(ngModel)]="email"
+                name="email">
+
+            <textarea
+                rows="6"
+                placeholder="Your Message"
+                [(ngModel)]="message"
+                name="message">
+            </textarea>
+
+            <button
+                type="button"
+                (click)="sendMessage()">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </div>
+
+    @if(name){
+
+    <h2 style="text-align:center; margin-top:30px;">
+        Welcome {{ name }} 👋
+    </h2>
+
+    }
+
+</section>

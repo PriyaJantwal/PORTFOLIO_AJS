@@ -1,0 +1,42 @@
+<section class="about" id="about">
+
+    <h1>About Me</h1>
+
+    <p class="intro">
+        I'm <span>{{ name }}</span>.
+        {{ intro }}
+    </p>
+
+    <div class="cards">
+
+        @for(skill of skills; track skill){
+
+        <div class="card">
+
+            <h2>🚀</h2>
+
+            <h3>{{ skill }}</h3>
+
+        </div>
+
+        }
+
+    </div>
+
+    <div class="stats">
+
+        @for(stat of stats; track stat.title){
+
+        <div>
+
+            <h2>{{ stat.number }}</h2>
+
+            <p>{{ stat.title }}</p>
+
+        </div>
+
+        }
+
+    </div>
+
+</section>
